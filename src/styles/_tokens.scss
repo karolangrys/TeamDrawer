@@ -1,0 +1,39 @@
+:root {
+  --bg: #f3f5f7;
+  --surface: #ffffff;
+  --surface-2: #eceff2;
+  --text: #17202a;
+  --text-dim: #667382;
+  --border: #e2e7ec;
+
+  --accent: #12b886;
+  --accent-ink: #0b7a5b;
+
+  --team-a: #3b82f6;
+  --team-a-bg: #eaf1fe;
+  --team-b: #f97316;
+  --team-b-bg: #fff2e6;
+
+  --danger: #ef4444;
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 1px 2px rgba(20, 30, 40, 0.05), 0 8px 24px rgba(20, 30, 40, 0.06);
+  --nav-h: 62px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1419;
+    --surface: #171e26;
+    --surface-2: #1f2831;
+    --text: #e6edf3;
+    --text-dim: #8b98a5;
+    --border: #2a343f;
+
+    --team-a-bg: #16233a;
+    --team-b-bg: #38230f;
+
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+}

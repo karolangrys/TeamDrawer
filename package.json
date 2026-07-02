@@ -1,0 +1,17 @@
+{
+  "name": "teamdrawer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Losowanie par 2vs2 do piłkarzyków z pilnowaniem równych meczów i różnych partnerów/przeciwników.",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "sass": "^1.77.8",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}
